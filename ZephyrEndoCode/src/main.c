@@ -77,7 +77,7 @@ void main(void)
 { 	long a = 0;
 	char string[80];
 	// use # as first character for comment to ignore
-	printk("# Endonasal Branch 7/17/24 from main()\n");
+	printk("# Endonasal Branch 7/17/24, recompiled 12/5/2026 from main()\n");
  
   	if(led_init())
   		printk("# led_init: success. Wait for LED blink\n");
